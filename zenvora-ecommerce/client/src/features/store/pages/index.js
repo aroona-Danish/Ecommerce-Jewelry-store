@@ -1,0 +1,10 @@
+export { HomePage } from './HomePage.jsx';
+export { ShopPage } from './ShopPage.jsx';
+export { CategoryPage } from './CategoryPage.jsx';
+export { ProductPage } from './ProductPage.jsx';
+export { CartPage } from './CartPage.jsx';
+export { WishlistPage } from './WishlistPage.jsx';
+export { AccountPage } from './AccountPage.jsx';
+export { VerifyEmailPage } from './VerifyEmailPage.jsx';
+export { CheckoutPage } from './CheckoutPage.jsx';
+export { AboutPage } from './AboutPage.jsx';
